@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /userDashboard
+Disallow: /dashboard
+
+Sitemap: https://shackles.in/sitemap.xml

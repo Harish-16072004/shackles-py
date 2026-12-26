@@ -1,0 +1,188 @@
+{
+  "version": 1,
+  "documents": [
+    {
+      "id": "brain-busters-arena-rules",
+      "title": "Brain Busters Arena Rules",
+      "path": "events/brain-busters-arena/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "brain-busters-arena",
+      "eventName": "Brain Busters Arena",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "dalgona-candy-rules",
+      "title": "Dalgona Candy Rules",
+      "path": "events/dalgona-candy/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "dalgona-candy",
+      "eventName": "Dalgona Candy",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "dimensions-forge-rules",
+      "title": "Dimensions Forge Rules",
+      "path": "events/dimensions-forge/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "dimensions-forge",
+      "eventName": "Dimensions Forge",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "engine-gamble-rules",
+      "title": "Engine Gamble Rules",
+      "path": "events/engine-gamble/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "engine-gamble",
+      "eventName": "Engine Gamble",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "film-quest-rules",
+      "title": "Film Quest Rules",
+      "path": "events/film-quest/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "film-quest",
+      "eventName": "Film Quest",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "innovation-duel-rules",
+      "title": "Innovation Duel Rules",
+      "path": "events/innovation-duel/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "innovation-duel",
+      "eventName": "Innovation Duel",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "mech-showdown-rules",
+      "title": "Mech Showdown Rules",
+      "path": "events/mech-showdown/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "mech-showdown",
+      "eventName": "Mech Showdown",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "red-light-green-light-rules",
+      "title": "Red Light Green Light Rules",
+      "path": "events/red-light-green-light/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "red-light-green-light",
+      "eventName": "Red Light Green Light",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "robo-rumble-rules",
+      "title": "Robo Rumble Rules",
+      "path": "events/robo-rumble/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "robo-rumble",
+      "eventName": "Robo Rumble",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "sky-shot-rules",
+      "title": "Sky Shot Rules",
+      "path": "events/sky-shot/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "sky-shot",
+      "eventName": "Sky Shot",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "survival-bid-rules",
+      "title": "Survival Bid Rules",
+      "path": "events/survival-bid/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "survival-bid",
+      "eventName": "Survival Bid",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "vision-trial-rules",
+      "title": "Vision Trial Rules",
+      "path": "events/vision-trial/rules.pdf",
+      "type": "event_rules",
+      "eventSlug": "vision-trial",
+      "eventName": "Vision Trial",
+      "format": "pdf",
+      "enabled": true
+    },
+    {
+      "id": "general-information",
+      "title": "Shackles Symposium General Information",
+      "path": "symposium/general-information.md",
+      "type": "general",
+      "eventSlug": null,
+      "format": "markdown",
+      "enabled": true
+    },
+    {
+      "id": "registration-policy",
+      "title": "Registration Policy",
+      "path": "symposium/registration-policy.md",
+      "type": "policy",
+      "eventSlug": null,
+      "format": "markdown",
+      "enabled": true
+    },
+    {
+      "id": "accommodation-policy",
+      "title": "Accommodation Policy",
+      "path": "symposium/accommodation-policy.md",
+      "type": "policy",
+      "eventSlug": null,
+      "format": "markdown",
+      "enabled": true
+    },
+    {
+      "id": "venue-information",
+      "title": "Venue Information",
+      "path": "symposium/venue-information.md",
+      "type": "general",
+      "eventSlug": null,
+      "format": "markdown",
+      "enabled": true
+    },
+    {
+      "id": "contact-information",
+      "title": "Contact Information",
+      "path": "symposium/contact-information.md",
+      "type": "general",
+      "eventSlug": null,
+      "format": "markdown",
+      "enabled": true
+    },
+    {
+      "id": "frequently-asked-questions",
+      "title": "Frequently Asked Questions",
+      "path": "faqs/frequently-asked-questions.md",
+      "type": "faq",
+      "eventSlug": null,
+      "format": "markdown",
+      "enabled": true
+    },
+    {
+      "id": "event-schedule",
+      "title": "Shackles 2026 Event Schedule",
+      "path": "schedules/event-schedule.json",
+      "type": "schedule",
+      "eventSlug": null,
+      "format": "json",
+      "enabled": true
+    }
+  ]
+}

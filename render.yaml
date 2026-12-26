@@ -1,0 +1,38 @@
+services:
+  - type: web
+    name: shackles-api
+    runtime: python
+    rootDir: backend
+    plan: free # Upgrade to "starter" to eliminate idle sleep and cold starts completely
+    buildCommand: pip install uv && uv sync --frozen --no-dev
+    startCommand: uv run uvicorn shackles.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: ENVIRONMENT
+        value: production
+      - key: DEBUG
+        value: "false"
+      - key: ACCESS_TOKEN_EXPIRE_MINUTES
+        value: "30"
+      - key: REFRESH_TOKEN_EXPIRE_DAYS
+        value: "7"
+      # Use "none" + secure=true when frontend and backend are on different domains (e.g., onrender.com + vercel.app).
+      # Use "lax" + secure=true when both share the same root domain (e.g., api.example.com + example.com).
+      - key: COOKIE_SAMESITE
+        value: none
+      - key: COOKIE_SECURE
+        value: "true"
+      - key: DATABASE_URL
+        sync: false
+      - key: SECRET_KEY
+        generateValue: true
+      - key: CHAT_HISTORY_SECRET
+        generateValue: true
+      - key: FRONTEND_URL
+        sync: false
+      - key: PUBLIC_APP_URL
+        sync: false
+      - key: KEEP_ALIVE_ENABLED
+        value: "false"
+      - key: KEEP_ALIVE_URL
+        sync: false
